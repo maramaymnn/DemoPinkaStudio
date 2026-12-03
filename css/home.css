@@ -1,0 +1,217 @@
+.home-page .main-content {
+  padding-block: 0;
+}
+
+.pill-cta {
+  display: inline-block;
+  background: var(--ink-espresso);
+  color: var(--bg-porcelain);
+  padding: 0.6rem 1.5rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.pill-cta:hover {
+  transform: translateY(-1px);
+  background: #320e1b;
+}
+
+/* Clean Luxury Hero */
+.dark-hero {
+  background: linear-gradient(180deg, var(--blush-mist) 0%, var(--bg-porcelain) 100%);
+  color: var(--ink-espresso);
+  padding-block: 3.75rem 4.25rem;
+  border-bottom: 1px solid var(--hairline-stone);
+}
+
+.dark-hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.dark-hero__inner.is-animating {
+  animation: heroFadeSlide 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes heroFadeSlide {
+  from {
+    opacity: 0.25;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dark-hero__eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-taupe);
+}
+
+.dark-hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.9rem, 5.6vw, 4.75rem);
+  font-weight: 400;
+  line-height: 1.02;
+  color: var(--ink-espresso);
+  margin: 0 0 1.6rem;
+}
+
+.hero-dots {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1.75rem;
+}
+
+.hero-dot {
+  width: 24px;
+  height: 4px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(71, 22, 40, 0.22);
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.hero-dot.is-active {
+  width: 40px;
+  background: var(--ink-espresso);
+}
+
+.dark-hero__visual {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--rose-border);
+}
+
+.dark-hero__img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 500px;
+}
+
+/* About Section */
+.about-band {
+  background: var(--bg-porcelain);
+  color: var(--ink-espresso);
+  padding-block: 4.5rem;
+  border-bottom: 1px solid var(--hairline-stone);
+}
+
+.about-band__grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.about-band__media {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--hairline-stone);
+}
+
+.about-band__img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  max-height: 460px;
+}
+
+.about-band__heading {
+  font-family: var(--font-body);
+  font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ink-espresso);
+  margin: 0 0 1rem;
+}
+
+.about-band__text {
+  margin: 0 0 1.5rem;
+  color: var(--ink-taupe);
+  max-width: 48ch;
+  font-size: 0.96rem;
+}
+
+/* Best Sellers Soft Rose Band */
+.bestsellers-band {
+  background: #f6eaee;
+  color: var(--ink-espresso);
+  padding-block: 4.5rem 5rem;
+}
+
+.bestsellers-band__heading {
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-espresso);
+  margin: 0 0 2.75rem;
+}
+
+.bestsellers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.25rem;
+  align-items: start;
+}
+
+.bestseller-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.bestseller-card__media {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--rose-border);
+  transition: transform 0.4s ease;
+}
+
+.bestseller-card__media:hover .bestseller-card__img {
+  transform: scale(1.015);
+}
+
+.bestseller-card__img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  transition: transform 0.4s ease;
+}
+
+.bestseller-card__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.bestseller-card__name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0;
+  color: var(--ink-espresso);
+}
+
+.bestseller-card__name:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bestseller-card__price {
+  font-size: 0.88rem;
+  color: var(--ink-taupe);
+  white-space: nowrap;
+}
